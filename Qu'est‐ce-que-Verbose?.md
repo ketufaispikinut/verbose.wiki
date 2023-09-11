@@ -1,0 +1,1 @@
+Verbose est un language de programmation écrit en anglais par des français mais qui s'écrit en français.
